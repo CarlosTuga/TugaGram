@@ -53,3 +53,19 @@ An active license also lets you:
 ### Pro license
 
 The license costs **€7.99 as a one-time PayPal payment**. To buy it, contact [@Carlostuga2025 on Telegram](https://t.me/Carlostuga2025). Once you receive your license, open **Settings → Activate TugaGram Pro**.
+
+## Imagens da aplicação / App screenshots
+
+Capturas do modo de demonstração da v1.29 / Screenshots from the v1.29 demo mode.
+
+**Mais Funções / More Features** — Acesso ao explorador básico, favoritos e análise de armazenamento / Access to the basic file explorer, favorites, and storage analysis.
+
+![TugaGram: ecrã Mais Funções / More Features screen](docs/images/mais-funcoes.webp)
+
+**Ferramentas Pro / Pro tools** — Duplicados, explorador, limpeza seletiva, pesquisa avançada e prioridades / Duplicate finder, file explorer, selective cleanup, advanced search, and priorities.
+
+![TugaGram: cartões das ferramentas Pro / Pro tools menu](docs/images/ferramentas-pro.webp)
+
+**Homebrew Store (Pro)** — Catálogo de aplicações PS4 organizado por categorias / PS4 app catalog organized by category.
+
+![TugaGram: catálogo Homebrew Store / Homebrew Store catalog](docs/images/homebrew-store.webp)
